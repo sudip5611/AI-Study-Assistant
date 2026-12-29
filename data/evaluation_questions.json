@@ -1,0 +1,86 @@
+[
+    {
+        "question": "What is supervised learning?",
+        "expected_answer": "Supervised learning uses labelled training data where each input has a known target.",
+        "expected_chunk": "chunk_0",
+        "answerable": true
+    },
+    {
+        "question": "What is unsupervised learning?",
+        "expected_answer": "Unsupervised learning discovers patterns or structures in unlabelled data.",
+        "expected_chunk": "chunk_0",
+        "answerable": true
+    },
+    {
+        "question": "Who invented machine learning?",
+        "expected_answer": "The provided study material does not mention the inventor.",
+        "expected_chunk": null,
+        "answerable": false
+    },
+    {
+        "question": "How does reinforcement learning work?",
+        "expected_answer": "An agent learns by interacting with an environment and receiving rewards or penalties.",
+        "expected_chunk": "chunk_1",
+        "answerable": true
+    },
+    {
+        "question": "What is the capital of France?",
+        "expected_answer": "The provided study material does not contain this information.",
+        "expected_chunk": null,
+        "answerable": false
+    },
+    {
+        "question": "What is the best programming language?",
+        "expected_answer": "The provided study material does not contain this information.",
+        "expected_chunk": null,
+        "answerable": false
+    },
+    {
+        "question": "What is a feature in machine learning?",
+        "expected_answer": "A feature is an input variable or attribute used by a machine learning model.",
+        "expected_chunk": "chunk_1",
+        "answerable": true
+    },
+    {
+        "question": "What is overfitting?",
+        "expected_answer": "Overfitting occurs when a model learns the training data too closely and performs poorly on unseen data.",
+        "expected_chunk": "chunk_2",
+        "answerable": true
+    },
+    {
+        "question": "What is inference in machine learning?",
+        "expected_answer": "Inference is using a trained model to produce predictions on new data.",
+        "expected_chunk": "chunk_1",
+        "answerable": true
+    },
+    {
+        "question": "What is a dataset in machine learning?",
+        "expected_answer": "A dataset is a collection of examples used for analysis or training.",
+        "expected_chunk": "chunk_1",
+        "answerable": true
+    },
+    {
+        "question": "What is the difference between training and testing data?",
+        "expected_answer": "Training data is used to fit the model, while testing data estimates its performance on unseen data.",
+        "expected_chunk": "chunk_2",
+        "answerable": true
+    },
+    {
+        "question": "What is underfitting?",
+        "expected_answer": "Underfitting occurs when a model is too simple to capture important patterns in the data.",
+        "expected_chunk": "chunk_2",
+        "answerable": true
+    },
+    {
+        "question": "Name three applications of machine learning.",
+        "expected_answer": "Applications include spam filtering, product recommendations, fraud detection, medical image analysis, and speech recognition.",
+        "expected_chunk": "chunk_3",
+        "answerable": true
+    },
+    {
+        "question": "What is reinforcement learning's objective?",
+        "expected_answer": "It tries to learn actions that maximise long-term reward.",
+        "expected_chunk": "chunk_1",
+        "answerable": true
+    }
+]

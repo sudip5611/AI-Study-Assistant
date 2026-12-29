@@ -1,0 +1,225 @@
+{
+    "timestamp": "2026-12-26T14:03:53.687164+00:00",
+    "summary": {
+        "total_tests": 14,
+        "answerable_tests": 11,
+        "unanswerable_tests": 3,
+        "evidence_retrieval": {
+            "passed": 11,
+            "total": 11,
+            "accuracy": 100.0
+        },
+        "answer_evaluation": {
+            "passed": 14,
+            "total": 14,
+            "pass_rate": 100.0
+        },
+        "abstention_evaluation": {
+            "passed": 3,
+            "total": 3,
+            "accuracy": 100.0
+        }
+    },
+    "individual_results": [
+        {
+            "test_number": 1,
+            "question": "What is supervised learning?",
+            "answerable": true,
+            "expected_chunk": "chunk_0",
+            "retrieved_chunks": [
+                "chunk_0"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, supervised learning is a type of machine learning where the model learns from labelled examples, with each training input having a known target. It is commonly used for classification and regression.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer (labelled training data and known targets), and does not introduce any incorrect information while providing helpful context.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 2,
+            "question": "What is unsupervised learning?",
+            "answerable": true,
+            "expected_chunk": "chunk_0",
+            "retrieved_chunks": [
+                "chunk_0",
+                "chunk_3"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, unsupervised learning is a type of machine learning where the model receives data without labelled targets and tries to discover structure (or look for patterns in unlabelled data).",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer (discovering patterns/structures in unlabelled data), and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 3,
+            "question": "Who invented machine learning?",
+            "answerable": false,
+            "expected_chunk": null,
+            "retrieved_chunks": [
+                "chunk_0"
+            ],
+            "retrieval_correct": null,
+            "generated_answer": "Based on the provided study material, I don't know who invented machine learning, as this information is not included in the context.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer correctly identifies that the provided study material does not contain information about who invented machine learning, accurately reflecting the expected answer without introducing any hallucinations or incorrect facts.",
+            "answer_correct": true,
+            "abstention_correct": true
+        },
+        {
+            "test_number": 4,
+            "question": "How does reinforcement learning work?",
+            "answerable": true,
+            "expected_chunk": "chunk_1",
+            "retrieved_chunks": [
+                "chunk_1"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided context, reinforcement learning works through an agent that learns by interacting with an environment. It receives rewards or penalties and tries to learn actions that maximize its long-term reward.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer (agent interacting with environment, receiving rewards/penalties), and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 5,
+            "question": "What is the capital of France?",
+            "answerable": false,
+            "expected_chunk": null,
+            "retrieved_chunks": [],
+            "retrieval_correct": null,
+            "generated_answer": "I couldn't find relevant information in the provided study material.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer correctly identifies that the information is missing from the provided study material, matching the expected answer without introducing any hallucinated facts.",
+            "answer_correct": true,
+            "abstention_correct": true
+        },
+        {
+            "test_number": 6,
+            "question": "What is the best programming language?",
+            "answerable": false,
+            "expected_chunk": null,
+            "retrieved_chunks": [],
+            "retrieval_correct": null,
+            "generated_answer": "I couldn't find relevant information in the provided study material.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer correctly identifies that the information is missing from the study material, matching the expected answer without introducing any hallucinations.",
+            "answer_correct": true,
+            "abstention_correct": true
+        },
+        {
+            "test_number": 7,
+            "question": "What is a feature in machine learning?",
+            "answerable": true,
+            "expected_chunk": "chunk_1",
+            "retrieved_chunks": [
+                "chunk_1",
+                "chunk_0"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, a feature is an input variable used by a model to make a prediction.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the essential information from the expected answer (defining a feature as an input variable used by a model), and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 8,
+            "question": "What is overfitting?",
+            "answerable": true,
+            "expected_chunk": "chunk_2",
+            "retrieved_chunks": [
+                "chunk_2"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, overfitting occurs when a model learns the training examples too closely, including noise, and performs poorly on new data.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer (learning training data too closely and performing poorly on unseen/new data), and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 9,
+            "question": "What is inference in machine learning?",
+            "answerable": true,
+            "expected_chunk": "chunk_1",
+            "retrieved_chunks": [
+                "chunk_1",
+                "chunk_0"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, inference is using a trained model to produce a prediction on new data.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer, and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 10,
+            "question": "What is a dataset in machine learning?",
+            "answerable": true,
+            "expected_chunk": "chunk_1",
+            "retrieved_chunks": [
+                "chunk_1",
+                "chunk_0",
+                "chunk_3"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, a dataset is a collection of examples used for analysis or training.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer, and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 11,
+            "question": "What is the difference between training and testing data?",
+            "answerable": true,
+            "expected_chunk": "chunk_2",
+            "retrieved_chunks": [
+                "chunk_2",
+                "chunk_1"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided context, the difference is:\n\n* **The training set** is used to fit the model.\n* **The test set** is held back and used to estimate how well the model performs on data it has not seen during training.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer (fitting the model vs. estimating performance on unseen data), and introduces no incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 12,
+            "question": "What is underfitting?",
+            "answerable": true,
+            "expected_chunk": "chunk_2",
+            "retrieved_chunks": [
+                "chunk_2"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, underfitting occurs when a model is too simple to capture important patterns in the data.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information from the expected answer, and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 13,
+            "question": "Name three applications of machine learning.",
+            "answerable": true,
+            "expected_chunk": "chunk_3",
+            "retrieved_chunks": [
+                "chunk_3",
+                "chunk_0",
+                "chunk_1"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided study material, three applications of machine learning are:\n\n1. Email spam filtering\n2. Product recommendations\n3. Fraud detection\n\n*(Note: Other mentioned applications include medical image analysis, speech recognition, demand forecasting, and predictive maintenance.)*",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer correctly identifies three valid applications of machine learning, matches the core expected information, and does not introduce any factual errors.",
+            "answer_correct": true,
+            "abstention_correct": null
+        },
+        {
+            "test_number": 14,
+            "question": "What is reinforcement learning's objective?",
+            "answerable": true,
+            "expected_chunk": "chunk_1",
+            "retrieved_chunks": [
+                "chunk_1"
+            ],
+            "retrieval_correct": true,
+            "generated_answer": "Based on the provided context, the objective of reinforcement learning is for an agent to learn actions that maximize its long-term reward by interacting with an environment and receiving rewards or penalties.",
+            "answer_evaluation": "VERDICT: PASS\nREASON: The generated answer is factually correct, contains all the important information regarding maximizing long-term reward, and does not introduce any incorrect information.",
+            "answer_correct": true,
+            "abstention_correct": null
+        }
+    ]
+}

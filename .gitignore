@@ -1,0 +1,30 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+
+# Vector database
+chroma_db/
+
+# Uploaded PDFs
+data/documents/uploads/
+
+# Logs and test cache
+logs/
+.pytest_cache/
